@@ -54,7 +54,7 @@ def run(panel, shock):
         e_frozen, e_live = wape(x.taps, predict_lgbm(frozen, x)), wape(x.taps, predict_lgbm(live, x))
         window = df[(df.week <= w) & (df.week > w - pd.Timedelta(days=28))]
         shift = psi(ref.level_ratio, window.level_ratio)
-        alarm = e_live > WAPE_LIMIT * normal and wait == 0
+        alarm = e_live > WAPE_LIMIT * normal and (wait == 0 or e_live > 2 * normal)
         log.append(dict(week=str(w.date()), frozen_wape=round(e_frozen, 4), monitored_wape=round(e_live, 4),
                         psi_level=round(shift, 3), input_warning=shift > PSI_LIMIT, alarm=bool(alarm), promoted=False))
         wait = max(wait - 1, 0)
