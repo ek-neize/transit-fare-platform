@@ -1,0 +1,14 @@
+route_id,agency_id,mode,fare_multiplier
+M1,METRO,subway,1.0
+M2,METRO,subway,1.0
+M3,METRO,streetcar,1.0
+M4,METRO,bus,1.0
+M5,METRO,bus,1.0
+R1,RAIL,rail,1.0
+R2,RAIL,rail,1.2
+R3,RAIL,rail,0.8
+R4,RAIL,rail,1.4
+S1,SUBURB,bus,1.0
+S2,SUBURB,bus,1.0
+S3,SUBURB,bus,1.0
+S4,SUBURB,bus,1.0

@@ -1,0 +1,13 @@
+agency_id,segment,taps,revenue
+METRO,commuter,17682.0,49676.24
+METRO,occasional,971.25,2796.38
+METRO,senior,2264.75,4269.96
+METRO,student,6397.0,13336.65
+RAIL,commuter,6578.25,56320.18
+RAIL,occasional,318.25,2730.03
+RAIL,senior,768.25,4350.26
+RAIL,student,2383.0,15590.72
+SUBURB,commuter,5280.0,19649.13
+SUBURB,occasional,308.75,1144.28
+SUBURB,senior,617.25,1478.32
+SUBURB,student,2011.0,5743.06

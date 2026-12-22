@@ -1,0 +1,39 @@
+{
+  "validation_wape": {
+    "seasonal_naive": 0.10899727747080883,
+    "four_week_avg": 0.10444909848985255,
+    "holt_winters": 0.08972336052922754,
+    "lightgbm": 0.05245349362223173
+  },
+  "test_wape": {
+    "seasonal_naive": 0.11591185689323424,
+    "four_week_avg": 0.1055014651989747,
+    "holt_winters": 0.09240381065897653,
+    "lightgbm": 0.05988129747125324
+  },
+  "champion": "lightgbm",
+  "best_baseline": "holt_winters",
+  "reduction_vs_best_baseline": 0.35196073577257725,
+  "reduction_vs_best_ci95": [
+    0.174,
+    0.488
+  ],
+  "reduction_vs_seasonal_naive": 0.48338936950678335,
+  "reduction_vs_naive_ci95": [
+    0.364,
+    0.573
+  ],
+  "test_weeks": 17,
+  "test_wape_disrupted_days": {
+    "seasonal_naive": 0.1623,
+    "four_week_avg": 0.1491,
+    "holt_winters": 0.1301,
+    "lightgbm": 0.0969
+  },
+  "test_wape_normal_days": {
+    "seasonal_naive": 0.0933,
+    "four_week_avg": 0.0832,
+    "holt_winters": 0.0709,
+    "lightgbm": 0.0558
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "shock_week": "2026-08-31",
+  "normal_weekly_wape": 0.0525,
+  "alarm_threshold": 0.0683,
+  "scenarios": {
+    "none": {
+      "alarms": 2,
+      "promoted": 0,
+      "input_warnings": 8,
+      "first_alarm": "2026-09-14",
+      "frozen_wape": 0.0584,
+      "monitored_wape": 0.0584,
+      "weeks": [
+        {
+          "week": "2026-08-03",
+          "frozen_wape": 0.0547,
+          "monitored_wape": 0.0547,
+          "psi_level": 0.176,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-10",
+          "frozen_wape": 0.076,
+          "monitored_wape": 0.076,
+          "psi_level": 0.18,
+          "input_warning": false,
+          "alarm": true,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-17",
+          "frozen_wape": 0.0648,
+          "monitored_wape": 0.0648,
+          "psi_level": 0.031,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-24",
+          "frozen_wape": 0.0733,
+          "monitored_wape": 0.0733,
+          "psi_level": 0.138,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-31",
+          "frozen_wape": 0.0515,
+          "monitored_wape": 0.0515,
+          "psi_level": 0.121,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-07",
+          "frozen_wape": 0.0569,
+          "monitored_wape": 0.0569,
+          "psi_level": 2.162,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-14",
+          "frozen_wape": 0.074,
+          "monitored_wape": 0.074,
+          "psi_level": 2.081,
+          "input_warning": true,
+          "alarm": true,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-21",
+          "frozen_wape": 0.0938,
+          "monitored_wape": 0.0938,
+          "psi_level": 2.511,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-28",
+          "frozen_wape": 0.0467,
+          "monitored_wape": 0.0467,
+          "psi_level": 0.885,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-05",
+          "frozen_wape": 0.0572,
+          "monitored_wape": 0.0572,
+          "psi_level": 0.854,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-12",
+          "frozen_wape": 0.0548,
+          "monitored_wape": 0.0548,
+          "psi_level": 0.627,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-19",
+          "frozen_wape": 0.0656,
+          "monitored_wape": 0.0656,
+          "psi_level": 0.125,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-26",
+          "frozen_wape": 0.0482,
+          "monitored_wape": 0.0482,
+          "psi_level": 0.223,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-02",
+          "frozen_wape": 0.048,
+          "monitored_wape": 0.048,
+          "psi_level": 0.105,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-09",
+          "frozen_wape": 0.0426,
+          "monitored_wape": 0.0426,
+          "psi_level": 0.248,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-16",
+          "frozen_wape": 0.0611,
+          "monitored_wape": 0.0611,
+          "psi_level": 1.788,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-23",
+          "frozen_wape": 0.0585,
+          "monitored_wape": 0.0585,
+          "psi_level": 0.537,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        }
+      ]
+    },
+    "step": {
+      "alarms": 3,
+      "promoted": 2,
+      "input_warnings": 8,
+      "first_alarm": "2026-08-31",
+      "frozen_wape": 0.0859,
+      "monitored_wape": 0.0799,
+      "weeks": [
+        {
+          "week": "2026-08-03",
+          "frozen_wape": 0.0547,
+          "monitored_wape": 0.0547,
+          "psi_level": 0.176,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-10",
+          "frozen_wape": 0.076,
+          "monitored_wape": 0.076,
+          "psi_level": 0.18,
+          "input_warning": false,
+          "alarm": true,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-17",
+          "frozen_wape": 0.0648,
+          "monitored_wape": 0.0648,
+          "psi_level": 0.031,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-24",
+          "frozen_wape": 0.0733,
+          "monitored_wape": 0.0733,
+          "psi_level": 0.138,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-31",
+          "frozen_wape": 0.218,
+          "monitored_wape": 0.218,
+          "psi_level": 0.121,
+          "input_warning": false,
+          "alarm": true,
+          "promoted": true
+        },
+        {
+          "week": "2026-09-07",
+          "frozen_wape": 0.1737,
+          "monitored_wape": 0.1198,
+          "psi_level": 0.583,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-14",
+          "frozen_wape": 0.097,
+          "monitored_wape": 0.074,
+          "psi_level": 0.575,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-21",
+          "frozen_wape": 0.1313,
+          "monitored_wape": 0.1271,
+          "psi_level": 0.783,
+          "input_warning": true,
+          "alarm": true,
+          "promoted": true
+        },
+        {
+          "week": "2026-09-28",
+          "frozen_wape": 0.0487,
+          "monitored_wape": 0.058,
+          "psi_level": 0.31,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-05",
+          "frozen_wape": 0.0602,
+          "monitored_wape": 0.0591,
+          "psi_level": 0.452,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-12",
+          "frozen_wape": 0.0562,
+          "monitored_wape": 0.0573,
+          "psi_level": 0.49,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-19",
+          "frozen_wape": 0.0671,
+          "monitored_wape": 0.0633,
+          "psi_level": 0.125,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-26",
+          "frozen_wape": 0.0481,
+          "monitored_wape": 0.0504,
+          "psi_level": 0.223,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-02",
+          "frozen_wape": 0.0499,
+          "monitored_wape": 0.0527,
+          "psi_level": 0.105,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-09",
+          "frozen_wape": 0.0436,
+          "monitored_wape": 0.0453,
+          "psi_level": 0.248,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-16",
+          "frozen_wape": 0.063,
+          "monitored_wape": 0.0537,
+          "psi_level": 1.788,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-23",
+          "frozen_wape": 0.06,
+          "monitored_wape": 0.0606,
+          "psi_level": 0.537,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        }
+      ]
+    },
+    "slide": {
+      "alarms": 5,
+      "promoted": 3,
+      "input_warnings": 8,
+      "first_alarm": "2026-09-07",
+      "frozen_wape": 0.0846,
+      "monitored_wape": 0.0758,
+      "weeks": [
+        {
+          "week": "2026-08-03",
+          "frozen_wape": 0.0547,
+          "monitored_wape": 0.0547,
+          "psi_level": 0.176,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-10",
+          "frozen_wape": 0.076,
+          "monitored_wape": 0.076,
+          "psi_level": 0.18,
+          "input_warning": false,
+          "alarm": true,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-17",
+          "frozen_wape": 0.0648,
+          "monitored_wape": 0.0648,
+          "psi_level": 0.031,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-24",
+          "frozen_wape": 0.0733,
+          "monitored_wape": 0.0733,
+          "psi_level": 0.138,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-08-31",
+          "frozen_wape": 0.0506,
+          "monitored_wape": 0.0506,
+          "psi_level": 0.121,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-07",
+          "frozen_wape": 0.0813,
+          "monitored_wape": 0.0813,
+          "psi_level": 2.162,
+          "input_warning": true,
+          "alarm": true,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-14",
+          "frozen_wape": 0.072,
+          "monitored_wape": 0.072,
+          "psi_level": 1.974,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-21",
+          "frozen_wape": 0.1522,
+          "monitored_wape": 0.1522,
+          "psi_level": 2.253,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-09-28",
+          "frozen_wape": 0.0764,
+          "monitored_wape": 0.0764,
+          "psi_level": 0.523,
+          "input_warning": true,
+          "alarm": true,
+          "promoted": true
+        },
+        {
+          "week": "2026-10-05",
+          "frozen_wape": 0.0961,
+          "monitored_wape": 0.0957,
+          "psi_level": 0.375,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-12",
+          "frozen_wape": 0.0776,
+          "monitored_wape": 0.0763,
+          "psi_level": 0.128,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-19",
+          "frozen_wape": 0.0669,
+          "monitored_wape": 0.0584,
+          "psi_level": 0.261,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-10-26",
+          "frozen_wape": 0.0779,
+          "monitored_wape": 0.0861,
+          "psi_level": 0.185,
+          "input_warning": false,
+          "alarm": true,
+          "promoted": true
+        },
+        {
+          "week": "2026-11-02",
+          "frozen_wape": 0.0796,
+          "monitored_wape": 0.0542,
+          "psi_level": 0.124,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-09",
+          "frozen_wape": 0.0823,
+          "monitored_wape": 0.0484,
+          "psi_level": 0.129,
+          "input_warning": false,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-16",
+          "frozen_wape": 0.1083,
+          "monitored_wape": 0.0642,
+          "psi_level": 0.407,
+          "input_warning": true,
+          "alarm": false,
+          "promoted": false
+        },
+        {
+          "week": "2026-11-23",
+          "frozen_wape": 0.079,
+          "monitored_wape": 0.0691,
+          "psi_level": 0.316,
+          "input_warning": true,
+          "alarm": true,
+          "promoted": true
+        }
+      ]
+    }
+  }
+}

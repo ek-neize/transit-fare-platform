@@ -1,0 +1,32 @@
+{
+  "train_rows": 20670,
+  "test_rows": 18186,
+  "test_churn_rate": 0.06933905201803585,
+  "models": {
+    "logistic": {
+      "roc_auc": 0.6933349888777869,
+      "pr_auc": 0.15018548873531434,
+      "brier": 0.06294390766525158,
+      "mean_predicted": 0.0904996546297739,
+      "top10_lift": 2.673364164330787,
+      "top10_share_of_churners": 0.26724821570182394
+    },
+    "lightgbm": {
+      "roc_auc": 0.703485311533249,
+      "pr_auc": 0.18404596183589633,
+      "brier": 0.0612082411205638,
+      "mean_predicted": 0.06913293212348541,
+      "top10_lift": 2.895483442079339,
+      "top10_share_of_churners": 0.28945281522601113
+    }
+  },
+  "best_on_test": "lightgbm",
+  "logistic_drivers_per_std": {
+    "service_reduction": 0.54,
+    "duration_days": 0.29,
+    "tenure_days": -0.23,
+    "active_days_prior": -0.2,
+    "is_occasional": 0.18,
+    "past_disruptions": 0.18
+  }
+}

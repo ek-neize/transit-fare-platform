@@ -1,0 +1,4 @@
+agency_id,agency_name,base_fare,monthly_cap
+METRO,Metro City Transit,3.3,47.0
+RAIL,Regional Rail,7.5,
+SUBURB,Suburban Bus,3.8,

@@ -1,0 +1,5 @@
+segment,fare_elasticity,fare_low,fare_high,true_fare_elasticity,service_coef,service_low,service_high
+commuter,-0.163,-0.323,-0.004,-0.15,-0.525,-0.558,-0.492
+occasional,-0.517,-1.153,0.12,-0.5,-1.04,-1.141,-0.94
+senior,-0.481,-1.05,0.087,-0.25,-0.827,-0.896,-0.758
+student,-0.328,-0.606,-0.05,-0.3,-0.696,-0.739,-0.652
