@@ -56,7 +56,7 @@ mlflow ui --backend-store-uri sqlite:///mlflow.db
 
 ## How I built it
 I built the first version with an AI assistant, then worked through each stage, testing and questioning it.
-The scripts in `explorations/` show that work. One example: I traced a week with 15% forecast error that raised no alarm
+The scripts in `explorations/` show that work. One example: with the assistant's help, I traced a week with 15% forecast error that raised no alarm
 to a cooldown rule, and changed it so severe errors always alert.
 
 **Status:** the Streamlit app is complete. The Power BI report is planned; its data files and build guide are included.
