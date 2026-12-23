@@ -1,8 +1,20 @@
 # Multi-Agency Transit Fare & Service Impact Platform
 
+## How I built it
+I built the first version with an AI assistant, then worked through each stage, testing and questioning it.
+The scripts in `explorations/` show that work. One example: I traced a week with 15% forecast error that raised no alarm
+to a cooldown rule, and changed it so severe errors always alert.
+
+**Status:** the Streamlit app is complete. The Power BI report is planned; its data files and build guide are included.
 ## Demo (about 80 seconds)
 https://github.com/user-attachments/assets/24a09b8b-9deb-453f-a5f0-d16eb13f779d
 
+## How I built it
+I built the first version with an AI assistant, then worked through each stage, testing and questioning it.
+The scripts in `explorations/` show that work. One example: I traced a week with 15% forecast error that raised no alarm
+to a cooldown rule, and changed it so severe errors always alert.
+
+**Status:** the Streamlit app is complete. The Power BI report is planned; its data files and build guide are included.
 How do fare rises, service cuts and disruptions change ridership, revenue and what partner agencies are owed?
 This project answers that end to end: raw taps, checked warehouse, models, monitoring, decision tool.
 
