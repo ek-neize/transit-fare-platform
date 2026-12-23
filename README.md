@@ -1,5 +1,8 @@
 # Multi-Agency Transit Fare & Service Impact Platform
 
+## Demo (about 80 seconds)
+https://github.com/user-attachments/assets/24a09b8b-9deb-453f-a5f0-d16eb13f779d
+
 How do fare rises, service cuts and disruptions change ridership, revenue and what partner agencies are owed?
 This project answers that end to end: raw taps, checked warehouse, models, monitoring, decision tool.
 
